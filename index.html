@@ -11,7 +11,12 @@
 </head>
 
 <body>
+    <!--Début du nav-->
     <nav>
+        <a>
+            <img src="ressources/avatar.png" alt="avatar">
+            <span>Dr Cody</span>
+        </a>
         <ul>
             <li><a href="">Accueil</a></li>
             <li><a href="">À propos</a></li>
@@ -20,80 +25,196 @@
             <li><a href="">Contact</a></li>
         </ul>
     </nav>
+    <!--fin du nav-->
+    <!--début du header-->
     <header>
         <div>
             <h5> SALUT ! MOI C'EST </h5>
         </div>
         <div>
-            <h1> Dr Cody</h1>
+            <span> Dr Cody</span>
+            <img src="ressources/code-solid-full.svg" alt="Dr Cody">
         </div>
         <div>
             <p> Je t'apprends à diagnostiquer les bugs et à soigner ton code. </p>
         </div>
+        <button type="button"> Découvre mes projets </button>
+        <button type="button"> Me contacter </button>
         <figure>
-            <img src="">
+            <img src="ressources/hero.png" alt="hero">
         </figure>
     </header>
+    <!--fin du header-->
+    <!--Début du main-->
     <main>
+        <!--Début section à propos-->
         <section>
+            <figure>
+                <img src="ressources/apropos.png">
+            </figure>
             <h2> À propos de moi </h2>
             <p> Je suis Dr Cody, explorateur du code et passionné par la transmission des connaissances !</p>
-            <p> Ma mission ? Transformer les concepts complexe en aventures accessibles, éveiller la curiosité et donner à chacun l'envie de créer. </p>
-            <p> Entre deux bugs à soigner, j'imagine, j'expérimente et je partage mes découvertes. Parce qu'apprendre à coder, c'est surtout découvrir qu'on peut donner vie à ses idées !</p>
+            <p> Ma mission ? Transformer les concepts complexe en aventures accessibles, éveiller la curiosité et donner
+                à chacun l'envie de créer. </p>
+            <p> Entre deux bugs à soigner, j'imagine, j'expérimente et je partage mes découvertes. Parce qu'apprendre à
+                coder, c'est surtout découvrir qu'on peut donner vie à ses idées !</p>
+            <div>
+                <img src="ressources/expertise.png" alt="expertise">
+                <h3>Expertise</h3>
+                <p>Web & design interactif</p>
+            </div>
+            <div>
+                <img src="ressources/univers.png" alt="univers">
+                <h3>univers</h3>
+                <p> Science-fiction</p>
+            </div>
+            <div>
+                <img src="ressources/archetype.png" alt="archétype">
+                <h3>Archétype</h3>
+                <p>The experimenter</p>
+            </div>
+            <div>
+                <img src="ressources/superpouvoir.png" alt="super-pouvoir">
+                <h5>Super-pouvoir</h5>
+                <p>Débugue par télépathie</p>
+            </div>
         </section>
-
-        </nav>
-        <header>
-            <div> </div>
-            <figure> </figure>
-        </header>
-        <main>
-            <section> </section>
-            <section> </section>
-            <section> </section>
-            <section>
+        <!--fin section à propos-->
+        <!--Début section mes compétences-->
+        <section>
+            <h2> Mes compétences </h2>
+            <ul>
+                <li>
+                    <img src="ressources/html.png" alt="html">
+                    <h3> html </h3>
+                    <meter max=100 value="95"></meter>
+                    <p>95%</p>
+                </li>
+                <li>
+                    <img src="ressources/css.png" alt="css">
+                    <h3>css</h3>
+                    <meter max="100" value="90"></meter>
+                    <p>90%</p>
+                </li>
+                <li>
+                    <img src="ressources/js.png" alt="javascrypt">
+                    <h3>Javascrypt</h3>
+                    <meter max="100" value="70"></meter>
+                    <p>70%</p>
+                </li>
+                <li>
+                    <img src="ressources/ui.png" alt="ui">
+                    <h3> UI / UX design </h3>
+                    <meter max="100" value="85"></meter>
+                    <p>85%</p>
+                </li>
+            </ul>
+        </section>
+        <!--fin section mes compétences-->
+        <!--Début section mes projets-->
+        <section>
+            <ul>
+                <h2> Mes projets </h2>
+                <li>
+                    <img src="ressources/project-game-arena.jpg" alt="game">
+                    <h3>game</h3>
+                    <p>Plateforme pédagogique dédiée aux étudiants du cours IFCPM</p>
+                    <p>html</p>
+                    <p>css</p>
+                    <p>javascrypt</p>
+                </li>
+                <li>
+                    <img src="ressources/project-dashboard.jpg" alt="dashboard">
+                    <h2>Dashboard</h2>
+                    <p>Interface d'administration avec tableaux de bords et analytics </p>
+                    <p>html</p>
+                    <p>css</p>
+                    <p>javascrypt</p>
+                    <p>api</p>
+                </li>
+                <li>
+                    <img src="ressources/project-robo-friend.jpg" alt="robot">
+                    <h2>Avatar</h2>
+                    <p>personnage généré via chatgpt et adapté dans adobe illustrator</p>
+                    <p>chatgpt</p>
+                    <p>adibe illustrator</p>
+            </ul>
+        </section>
+        <!--fin section mes projets-->
+        <!--Début section adresse et formulaire-->
+        <section>
+            <div>
+                <address>
+                    <p>Une idée ? Un projet ?</p>
+                    <p>N'hésitez pas à me laisser un message, je serai ravi d'en discuter !</p><br>
+                    <ul>
+                        <li><a href="tel:+33123456789">+33 1 23 45 67 89</a></li>
+                        <li><a href="mailto:dr.cody@example.com">dr.cody@example.com</a></li>
+                        <img src="ressources/contact.png" alt="contact">
+                    </ul>
+                </address>
+            </div>
+            <form action="/traitement" method="post">
                 <div>
-                    <address>
-                        <p>Une idée ? Un projet ?</p>
-                        <p>N'hésitez pas à me laisser un message, je serai ravi d'en discuter !</p><br>
-                        <ul>
-                            <li><a href="tel:+33123456789">+33 1 23 45 67 89</a></li>
-                            <li><a href="mailto:dr.cody@example.com">dr.cody@example.com</a></li>
-                        </ul>
-                    </address>
+                    <input type="text" name="Nom" placeholder="Nom" required>
                 </div>
-                <form action="/traitement" method="post">
-                    <div>
-                        <input type="text" name="Nom" placeholder="Nom" required>
-                    </div>
-                    <div>
-                        <input type="email" name="Email" placeholder="Email" required>
-                    </div>
-                    <div>
-                        <input type="text" name="Objet" placeholder="Objet" required>
-                    </div>
-                    <div>
-                        <textarea type="text" name="Message" placeholder="Message" required></textarea>
-                    </div>
-                    <button type="submit">Envoyer le message</button>
-                </form>
+                <div>
+                    <input type="email" name="Email" placeholder="Email" required>
                 </div>
-            </section>
-        </main>
-        <footer>
-            <a href="">Dr Cody</a>
-            <p>Développeur front-end passionné par le web et les nouvelles technologies.</p>
-            <nav>
-                <a href="">Accueil</a>
-                <a href="">À propos</a>
-                <a href="">Projets</a>
-                <a href="">Contact</a>
-            </nav>
-            <ul> </ul>
-            <p> © 2026 Dr Cody Tous droits réservés. </p>
-        </footer>
-
-        <!-- Indentation: shift + alt + F -->
+                <div>
+                    <input type="text" name="Objet" placeholder="Objet" required>
+                </div>
+                <div>
+                    <textarea type="text" name="Message" placeholder="Message" required></textarea>
+                </div>
+                <button type="submit">Envoyer le message</button>
+                <img src="ressources/enveloppe.png" alt="enveloppe">
+            </form>
+            </div>
+        </section>
+        <!--fin section adresse et formulaire-->
+    </main>
+    <!--fin du main-->
+    <!--Début du footer-->
+    <footer>
+        <a>
+            <img src="ressources/avatar.png" alt="avatar">
+            <p>Dr COdy</p>
+        </a>
+        <p>Développeur front-end passionné par le web et les nouvelles technologies.</p>
+        <nav>
+            <a href="">Accueil</a>
+            <a href="">À propos</a>
+            <a href="">Projets</a>
+            <a href="">Contact</a>
+        </nav>
+        <ul>
+            <li>
+                <a href="">
+                    <img src="ressources/envelope-solid-full-black.svg">
+                </a>
+            </li>
+            <li>
+                <a href="">
+                    <img src="ressources/phone-solid-full.svg">
+                </a>
+            </li>
+            <li>
+                <a href="">
+                    <img src="ressources/github-brands-solid-full.svg">
+                </a>
+            </li>
+            <li>
+                <a href="">
+                    <img src="ressources/linkedin-in-brands-solid-full.svg">
+                </a>
+            </li>
+        </ul>
+        <p> © 2026 Dr Cody Tous droits réservés. </p>
+    </footer>
+    <!--fin du footer-->
+    <!-- Indentation: shift + alt + F -->
 </body>
 
 </html>
+<!-- Indentation: shift + alt + F -->
